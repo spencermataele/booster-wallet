@@ -35,3 +35,16 @@ dependencies {
 tasks.named('test') {
 	useJUnitPlatform()
 }
+// backend/build.gradle
+tasks.register('copyFrontend', Copy) {
+	dependsOn(':frontend:buildAngular')   // tie to a custom Angular task
+	from('../frontend/dist/app')
+	into('src/main/resources/static')
+}
+
+// Define the Angular build as an Exec task
+tasks.register('buildAngular', Exec) {
+	workingDir '../frontend'
+	commandLine 'bash', '-lc', 'npm ci && npm run build -- --configuration=production'
+}
+tasks.named('processResources') { dependsOn 'copyFrontend' }
