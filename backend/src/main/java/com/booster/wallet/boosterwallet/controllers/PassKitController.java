@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("/api/passkit/v1")
 @RequiredArgsConstructor
-public class PasskitController {
+public class PassKitController {
 
     private final PasskitWebService passkit;
 

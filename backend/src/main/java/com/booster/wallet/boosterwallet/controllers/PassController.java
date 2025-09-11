@@ -1,8 +1,16 @@
 package com.booster.wallet.boosterwallet.controllers;
 
+import com.booster.wallet.boosterwallet.services.ApplePassService;
+import org.springframework.http.HttpHeaders;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import lombok.RequiredArgsConstructor;
+
+import java.util.Map;
+import java.util.UUID;
 
 @RestController
 @RequestMapping("/api/passes")
@@ -10,8 +18,8 @@ import lombok.RequiredArgsConstructor;
 public class PassController {
 
     private final ApplePassService applePassService;
-    private final GoogleWalletService googleWalletService;
-    private final SamsungWalletService samsungWalletService;
+    private final com.booster.wallet.boosterwallet.services.GoogleWalletService googleWalletService;
+    private final com.booster.wallet.boosterwallet.services.SamsungWalletService samsungWalletService;
 
     @GetMapping(value = "/apple/{supporterID}", produces = "application/vnd.apple.pkpass")
     public ResponseEntity<byte[]> apple(@PathVariable UUID supporterID) {
@@ -23,11 +31,11 @@ public class PassController {
 
     @GetMapping("/google/save/{supporterId}")
     public Map<String, String> googleSave(@PathVariable UUID supporterId) {
-        return Map.of("saveUrl", googleService.buildSaveUrl(supporterId));
+        return Map.of("saveUrl", googleWalletService.buildSaveGoogleUrl(supporterId));
     }
 
     @GetMapping("/samsung/add/{supporterId}")
     public Map<String, String> samsungAdd(@PathVariable UUID supporterId) {
-        return Map.of("addUrl", samsungService.createOrLinkCard(supporterId));
+        return Map.of("addUrl", samsungWalletService.createOrLinkCard(supporterId));
     }
 }

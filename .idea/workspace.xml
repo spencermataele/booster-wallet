@@ -4,9 +4,20 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="99a741bd-61f0-44a0-9157-59ae9d62e48e" name="Changes" comment="App framework setup in progress">
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+    <list default="true" id="99a741bd-61f0-44a0-9157-59ae9d62e48e" name="Changes" comment="Adds Checkout Offer and Passkit services">
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/controllers/PassKitController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/RedemptionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/implementations/ApplePassServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/implementations/GoogleWalletServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/implementations/SamsungWalletServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/controllers/ApplePassKitController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/controllers/PassController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/controllers/PassController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/GoogleWalletService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/GoogleWalletService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/OfferService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/OfferService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/PasskitWebService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/PasskitWebService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/SamsungWalletService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/booster/wallet/boosterwallet/services/SamsungWalletService.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,6 +57,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -79,7 +91,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "advanced.settings",
+    "settings.editor.selected.configurable": "reference.projectsettings.compiler.annotationProcessors",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -88,7 +100,11 @@
       <recent name="C:\Users\Emaya's PC\AngularApps\booster-wallet\backend\src\main\resources\static" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Emaya's PC\AngularApps\booster-wallet" />
       <recent name="C:\Users\Emaya's PC\AngularApps\booster-wallet\backend" />
+    </key>
+    <key name="ExtractSuperBase.RECENT_KEYS">
+      <recent name="com.booster.wallet.boosterwallet.services.implementations" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -109,6 +125,7 @@
       <updated>1757295102799</updated>
       <workItem from="1757295104007" duration="4922000" />
       <workItem from="1757550158908" duration="842000" />
+      <workItem from="1757551211357" duration="6826000" />
     </task>
     <task id="LOCAL-00001" summary="initial commit">
       <option name="closed" value="true" />
@@ -126,7 +143,31 @@
       <option name="project" value="LOCAL" />
       <updated>1757299660120</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Fixes gradle issues and adds controllers and dtos">
+      <option name="closed" value="true" />
+      <created>1757554254414</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1757554254414</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Adds wallet services">
+      <option name="closed" value="true" />
+      <created>1757554536980</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1757554536980</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Adds Checkout Offer and Passkit services">
+      <option name="closed" value="true" />
+      <created>1757554871130</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1757554871130</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -135,6 +176,9 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="initial commit" />
     <MESSAGE value="App framework setup in progress" />
-    <option name="LAST_COMMIT_MESSAGE" value="App framework setup in progress" />
+    <MESSAGE value="Fixes gradle issues and adds controllers and dtos" />
+    <MESSAGE value="Adds wallet services" />
+    <MESSAGE value="Adds Checkout Offer and Passkit services" />
+    <option name="LAST_COMMIT_MESSAGE" value="Adds Checkout Offer and Passkit services" />
   </component>
 </project>

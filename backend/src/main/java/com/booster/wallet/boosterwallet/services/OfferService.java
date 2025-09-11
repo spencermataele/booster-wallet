@@ -1,7 +1,9 @@
-package com.booster.wallet.booserwallet.services;
+package com.booster.wallet.boosterwallet.services;
 
-import com.booster.wallet.dto.*;
+import com.booster.wallet.boosterwallet.dto.OfferDto;
+import java.util.*;
 
-public interface RedemptionService {
-    RedemptionResult redeem(String offerSlug, RedemptionRequest request);
+public interface OfferService {
+    List<OfferDto> getPublicOffers();
+    List<OfferDto> getOffersForSupporter(UUID supporterId);
 }

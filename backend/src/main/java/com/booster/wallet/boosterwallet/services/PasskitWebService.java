@@ -1,4 +1,4 @@
-package com.booster.wallet.booserwallet.services;
+package com.booster.wallet.boosterwallet.services;
 
 import org.springframework.http.ResponseEntity;
 
