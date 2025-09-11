@@ -1,0 +1,39 @@
+booster-wallet/
+├─ frontend/
+│  ├─ src/
+│  │  ├─ app/
+│  │  │  ├─ core/                # auth guards, interceptors, config service
+│  │  │  ├─ shared/              # ui atoms, pipes
+│  │  │  ├─ features/
+│  │  │  │  ├─ purchase/         # paywall + success
+│  │  │  │  ├─ wallet/           # add-to-wallet buttons/logic
+│  │  │  │  ├─ offers/           # offers list for supporters
+│  │  │  │  ├─ redeem/           # merchant scanner page
+│  │  │  │  └─ admin/            # CRUD for merchants/offers (secured)
+│  │  │  ├─ app.routes.ts
+│  │  │  └─ app.config.ts
+│  │  ├─ environments/
+│  │  │  ├─ environment.ts
+│  │  │  └─ environment.prod.ts
+│  │  └─ main.ts
+│  └─ package.json
+│
+└─ backend/
+   ├─ src/main/java/com/booster/wallet/
+   │  ├─ BoosterWalletApplication.java
+   │  ├─ config/                 # security, CORS, object mappers, Stripe, Wallet clients
+   │  ├─ controllers/            # REST endpoints
+   │  ├─ services/               # business logic
+   │  ├─ services/apple/
+   │  ├─ services/google/
+   │  ├─ services/samsung/
+   │  ├─ repositories/           # JPA repos
+   │  ├─ domain/                 # JPA entities
+   │  ├─ dto/                    # request/response models
+   │  ├─ util/                   # signing, QR utils, barcode gen
+   │  └─ webhooks/               # Stripe webhook handler
+   ├─ src/main/resources/
+   │  ├─ application.yml
+   │  ├─ db/migration/           # Flyway V1__init.sql etc
+   │  └─ certificates/           # (local dev only) apple.p12, wwdr.pem
+   └─ build.gradle

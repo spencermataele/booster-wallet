@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="dataSourceStorageLocal" created-in="IU-241.14494.240">
+    <data-source name="booster@localhost" uuid="e07b32ae-89b2-4e52-b5e0-7b7ba2cd1505">
+      <database-info product="" version="" jdbc-version="" driver-name="" driver-version="" dbms="MYSQL" />
+      <user-name>booster</user-name>
+      <schema-mapping />
+    </data-source>
+  </component>
+</project>
